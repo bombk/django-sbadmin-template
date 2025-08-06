@@ -1,0 +1,84 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}SB Admin 2 - Other Utilities{% endblock %}
+
+{% block content %}
+
+    <!-- Page Heading -->
+    <h1 class="h3 mb-1 text-gray-800">Other Utilities</h1>
+    <p class="mb-4">Bootstrap's default utility classes can be found on the official <a
+            href="https://getbootstrap.com/docs/4.6/utilities/borders/">Bootstrap Documentation</a> page. The custom utilities
+        below were created to extend this theme's utility classes into custom cards and components.</p>
+
+    <!-- Custom Card Utilities -->
+    <div class="row">
+
+        <div class="col-lg-6">
+
+            <!-- Custom no-arrow Button -->
+            <div class="card mb-4 py-3 border-left-primary">
+                <div class="card-body">
+                    .no-arrow
+                    <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">Dropdown no-arrow Example:</div>
+                    <div class="dropdown no-arrow mb-4">
+                        <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink"
+                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Dropdown <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right shadow animated--fade-in"
+                            aria-labelledby="dropdownMenuLink">
+                            <div class="dropdown-header">Dropdown Header:</div>
+                            <a class="dropdown-item" href="#">Action</a>
+                            <a class="dropdown-item" href="#">Another action</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                        </div>
+                    </div>
+                    <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">Dropdown with arrow Example:</div>
+                    <div class="dropdown mb-4">
+                        <a class="dropdown-toggle" href="#" role="button" id="dropdownMenuLink"
+                            data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                            Dropdown <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <div class="dropdown-menu dropdown-menu-right shadow animated--fade-in"
+                            aria-labelledby="dropdownMenuLink">
+                            <div class="dropdown-header">Dropdown Header:</div>
+                            <a class="dropdown-item" href="#">Action</a>
+                            <a class="dropdown-item" href="#">Another action</a>
+                            <div class="dropdown-divider"></div>
+                            <a class="dropdown-item" href="#">Something else here</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="col-lg-6">
+
+            <!-- Custom progressbar -->
+            <div class="card mb-4 py-3 border-left-primary">
+                <div class="card-body">
+                    .progress-sm
+                    <div class="mb-1">Small Progress Bar</div>
+                    <div class="progress mb-4">
+                        <div class="progress-bar bg-danger" role="progressbar" style="width: 20%" aria-valuenow="20"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                    .progress-lg
+                    <div class="mb-1">Large Progress Bar</div>
+                    <div class="progress mb-4">
+                        <div class="progress-bar bg-info" role="progressbar" style="width: 80%" aria-valuenow="80"
+                            aria-valuemin="0" aria-valuemax="100"></div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+{% endblock %}
+
+

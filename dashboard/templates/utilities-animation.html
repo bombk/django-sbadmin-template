@@ -1,0 +1,68 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}SB Admin 2 - Animation Utilities{% endblock %}
+
+{% block content %}
+
+    <!-- Page Heading -->
+    <h1 class="h3 mb-1 text-gray-800">Animation Utilities</h1>
+    <p class="mb-4">Bootstrap's default utility classes can be found on the official <a
+            href="https://getbootstrap.com/docs/4.6/utilities/borders/">Bootstrap Documentation</a> page. The custom utilities
+        below were created to extend this theme's utility classes into custom cards and components.</p>
+
+    <!-- Grow In Utility -->
+    <div class="card position-relative">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Grow In Animation Utilty</h6>
+        </div>
+        <div class="card-body">
+            <div class="mb-3">
+                <code>.animated--grow-in</code>
+            </div>
+            <div class="small mb-1">Navbar Dropdown Example:
+                <a href="#" class="dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">
+                    Dropdown
+                </a>
+                <div class="dropdown-menu dropdown-menu-right animated--grow-in"
+                    aria-labelledby="navbarDropdown">
+                    <a class="dropdown-item" href="#">Action</a>
+                    <a class="dropdown-item" href="#">Another action</a>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+            </div>
+            <p class="mb-0">Sidebarのおすすめアニメーションです。このアニメーションは、要素が拡大しながら表示される効果を生み出します。ナビゲーションバーのドロップダウンメニューや、カードの表示など、様々な場所で利用できます。</p>
+        </div>
+    </div>
+
+    <!-- Fade In Utility -->
+    <div class="card position-relative mt-4">
+        <div class="card-header py-3">
+            <h6 class="m-0 font-weight-bold text-primary">Fade In Animation Utilty</h6>
+        </div>
+        <div class="card-body">
+            <div class="mb-3">
+                <code>.animated--fade-in</code>
+            </div>
+            <div class="small mb-1">Navbar Dropdown Example:
+                <a href="#" class="dropdown-toggle" id="navbarDropdown" role="button" data-toggle="dropdown"
+                    aria-haspopup="true" aria-expanded="false">
+                    Dropdown
+                </a>
+                <div class="dropdown-menu dropdown-menu-right animated--fade-in"
+                    aria-labelledby="navbarDropdown">
+                    <a class="dropdown-item" href="#">Action</a>
+                    <a class="dropdown-item" href="#">Another action</a>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="#">Something else here</a>
+                </div>
+            </div>
+            <p class="mb-0">このアニメーションは、要素がフェードインしながら表示される効果を生み出します。モーダルウィンドウや、画像ギャラリーなど、様々な場所で利用できます。</p>
+        </div>
+    </div>
+
+{% endblock %}
+
+
