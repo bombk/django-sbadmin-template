@@ -1,8 +1,12 @@
-from django.shortcuts import render
+from django.shortcuts import render,redirect
+from django.contrib.auth import authenticate, login
+from django.contrib import messages
+from django.contrib.auth.decorators import login_required
 from .models import DashboardStats, ChartData, TableData
 import json
 from datetime import date
 
+@login_required
 def dashboard(request):
     # Sample dashboard stats
     stats = [
@@ -88,7 +92,21 @@ def utilities_other(request):
     return render(request, 'utilities-other.html')
 
 def login_view(request):
-    return render(request, 'login.html')
+    if request.method == 'POST':
+        username = request.POST.get('username')
+        password = request.POST.get('password')
+        user = authenticate(request, username=username, password=password)
+        print(f"Attempting login for user: {username}")
+        if user is None:
+            print("Authentication failed.")
+        else:
+            print("Authentication successful.")
+        if user is not None:
+            login(request, user)
+            return redirect('dashboard')
+        else:
+            messages.error(request, 'Invalid username or password.')
+    return render(request, 'login.html')  # your SB Admin login template
 
 def register_view(request):
     return render(request, 'register.html')
