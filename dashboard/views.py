@@ -108,6 +108,10 @@ def login_view(request):
             messages.error(request, 'Invalid username or password.')
     return render(request, 'login.html')  # your SB Admin login template
 
+def logout_view(request):
+    from django.contrib.auth import logout
+    logout(request)
+    return redirect('login')
 def register_view(request):
     return render(request, 'register.html')
 

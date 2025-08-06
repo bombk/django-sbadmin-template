@@ -13,6 +13,7 @@ urlpatterns = [
     path('utilities-animation/', views.utilities_animation, name='utilities_animation'),
     path('utilities-other/', views.utilities_other, name='utilities_other'),
     path('login/', views.login_view, name='login'),
+    path('logout/', views.logout_view, name='logout'),
     path('register/', views.register_view, name='register'),
     path('forgot-password/', views.forgot_password, name='forgot_password'),
     path('404/', views.error_404, name='error_404'),
